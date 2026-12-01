@@ -8,6 +8,13 @@
 
 const RAMBLES = [
 {
+  "date": "01.12.26",
+  "title": "INTELLECTUALLY BEAN.",
+  "category": "MARGIN NOTES",
+  "preview": "A man’s eyebrows have made me question my intellectual security.",
+  "body": "<p>Silent but deadly. That’s how I would describe my favorite character… The person, the myth, the legend: Mr. Bean.</p><p>I recently saw an interview with Rowan Atkinson (the person, the myth, the legend behind Mr. Bean) where he morphed into Bean mid-conversation. And I mean <strong><em>morphed</em></strong>. I swear the man’s facial anatomy changed. Forehead wrinkles formed in places I didn’t think possible. Entirely different human being.</p><p>It made me wonder how much brainpower actually goes into appearing utterly ridiculous… goofy? I don’t know… how does one describe Mr. Bean?</p><p>Which is particularly funny to me as someone who has spent the better part of her twenties doing the exact opposite.</p><p>I spend an unreasonable amount of time deliberating over my word choices, trying to articulate my thoughts, and generally attempting to give the impression that there is something of substance occurring between my ears (whether there is… debatable). Meanwhile, Rowan Atkinson can communicate an entire train of thought without uttering a coherent sentence.</p><p>And arguably, he’s better at communicating his thoughts than I am.</p><p>A humbling realization for someone pursuing a doctorate in a field that studies human communication (Perhaps there’s something to that whole ‘those who can’t do, teach’ thing).</p><p>I do wonder how secure you have to be in your own intelligence to have so little concern for appearing intelligent.</p><p>Unfortunately, I don’t think I’ve reached that level of intellectual security.</p><p>Back to my GRE words and slightly pretentious books about the dangers of pretension.</p><div class=\"entry-scrawl\">BEAN THERE, NOT QUITE DONE THAT →</div>"
+},  
+{
   "date": "27.10.26",
   "title": "REJECTION PURGATORY.",
   "category": "MARGIN NOTES",
