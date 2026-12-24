@@ -8,6 +8,13 @@
 
 const RAMBLES = [
 {
+  "date": "16.12.26",
+  "title": "THE BITING HAND THAT FEEDS.",
+  "category": "MARGIN NOTES",
+  "preview": "An exercise in love and canine noncompliance.",
+  "body": "<p>I’ve been trying to teach my dog how to brush her teeth. Well, I guess more precisely, I’ve been trying to teach her not to bite me when I try to brush her teeth. This came after a vet appointment, which cost me a little bit over what one would pay for a weekend in New York City with delusions of grandeur (and a fundamental misunderstanding of my own tax bracket).</p><p>This experience has gotten me thinking about how absurd, and quite frankly, inconvenient, it is to love something that will never understand the hurdles you jump through to ensure their continued existence. My dog, for instance, will never know how much time I’ve spent researching canine periodontal disease. She will never know the lengths I go to with weighing out her kibble (a new routine, found out that at 16.5 pounds, she is obese). But it does make me wonder how many times I have received love throughout my life that I failed to notice. How many times have I inconvenienced others? How many times has someone had to look up how to brush my teeth without me biting them? (Okay fortunately, that one is <em>probably</em> a stretch).</p><p>I wonder how many of the things that I have historically attributed to an ease of existence that was actually the result of someone else’s lack of ease. The line between a convenient life and having others who truly love and care about you can be easy to blur.</p><p>And perhaps there is something kinda nice about being on the other side of that equation. I have no particular desire for my dog to understand the inconveniences she causes me (and my wallet). In fact, I would much prefer that she go through life under the impression that the world is an inherently accommodating place, that food materializes twice a day (in exactly 45g quantities), and that her continued existence requires very little administrative effort.</p><p>Although I would <em>love</em> it if she stopped biting me.</p><div class=\"entry-scrawl\">please stop biting me →</div>"
+},
+{
   "date": "01.12.26",
   "title": "INTELLECTUALLY BEAN.",
   "category": "MARGIN NOTES",
