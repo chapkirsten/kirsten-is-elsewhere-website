@@ -9,7 +9,7 @@
 const RAMBLES = [
 {
   "date": "27.12.26",
-  "title": "BRAVO ANTHROPOLOGIST.",
+  "title": "BRAVO ANTHROPOLOGY.",
   "category": "MARGIN NOTES",
   "preview": "On the arbitrary hierarchy of leisure.",
   "body": "<p>While scrolling through TikTok earlier today, I witnessed the intersection of two of my favorite things: Richard Ayoade and Real Housewives. Now, while I personally have yet to dip my toes into the world of The Real Housewives of London, it seems that Ayoade in fact has. He shared on The Big Fat Quiz of the Year how he looks forward to his Mondays when he can watch arguments over mews houses.</p><p>Earlier this year, I saw a Vogue article that made the argument that smart people watch reality TV. Embarrassingly, I found this a bit validating. Between Vogue and Richard Ayoade, I felt I had accumulated a sufficient amount of intellectual street cred to offset my Bravo consumption.</p><p>But it does make me wonder why we feel the need to justify the things we enjoy. And why only for certain things? Reading? Great. Watching women throw champagne at each other on a rooftop in NYC on television? Well, Vogue says it means I’m smart. I’m conducting an informal ethnographic study of affluent women, actually.</p><p>Can I not just like the Real Housewives, gosh darn it?</p><p>What makes something a worthy hobby? More importantly, why do I care if someone thinks my hobby is worthy? I don’t know. All I know is that there is something a wee bit absurd about seeking intellectual absolution from a British comedian (albeit a wonderful one) for how I decide to spend my evenings.</p><p>On an entirely related note, I've been thoroughly enjoying the new season of New York. Is Erika really too inarticulate to describe her husband as vindictive? (Her argument, not mine.) I will be dedicating a considerable amount of my intellectual bandwidth to this question.</p><div class=\"entry-scrawl\">tonight's fieldwork awaits →</div>"
@@ -331,7 +331,7 @@ const RAMBLES = [
     const featuredTitles = [
       'CHAPMAN ON CHAPMAN.',
       'BE GONE, STICKERS.',
-      'BRAVO ANTHROPOLOGIST.',
+      'BRAVO ANTHROPOLOGY.',
       'THE BITING HAND THAT FEEDS.',
       'MOSHING-APPROPRIATE.'
     ];
