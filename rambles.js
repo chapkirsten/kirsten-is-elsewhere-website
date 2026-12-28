@@ -331,8 +331,8 @@ const RAMBLES = [
     const featuredTitles = [
       'CHAPMAN ON CHAPMAN.',
       'BE GONE, STICKERS.',
-      'DIRECTED BY NATHAN FIELDER.',
-      'SUBTEXT.',
+      'BRAVO ANTHROPOLOGIST.',
+      'THE BITING HAND THAT FEEDS.',
       'MOSHING-APPROPRIATE.'
     ];
     const featuredRambles = featuredTitles
